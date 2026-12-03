@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang='pt-BR'>
+<head>
+  <meta charset='UTF-8'>
+  <meta name='viewport' content='width=device-width, initial-scale=1'>
+  <title>Login | Gestão Cardápio Web</title>
+  <link rel='stylesheet' href='css/style.css'>
+</head>
+<body>
+  <div class='card login'>
+    <img src='img/logo.png' alt='Cardápio Web' onerror='this.style.display="none"'>
+    <h2 id='titulo' style='text-align:center'>Entrar</h2>
+    <form id='form'>
+      <label id='lblNome' style='display:none'>Nome <input id='nome'></label>
+      <label>E-mail <input id='email' type='email' required></label>
+      <label>Senha <input id='senha' type='password' required></label>
+      <button class='btn' style='align-self:stretch'>Entrar</button>
+      <div class='msg' id='msg'></div>
+    </form>
+  </div>
+  <script src='config.js'></script>
+  <script src='js/login.js'></script>
+</body>
+</html>

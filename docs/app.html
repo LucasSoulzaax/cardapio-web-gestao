@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang='pt-BR'>
+<head>
+  <meta charset='UTF-8'>
+  <meta name='viewport' content='width=device-width, initial-scale=1'>
+  <title>Gestão | Cardápio Web</title>
+  <link rel='stylesheet' href='css/style.css'>
+</head>
+<body>
+  <header>
+    <img src='img/logo.png' alt='Logo' onerror='this.style.display="none"'>
+    <h1>Gestão de Clientes e Agenda</h1>
+    <span id='usuario'></span>
+    <button class='btn sec' onclick='localStorage.clear();location="login.html"'>Sair</button>
+  </header>
+  <nav id='menu'></nav>
+  <main id='conteudo'></main>
+  <script src='config.js'></script>
+  <script src='js/app.js'></script>
+</body>
+</html>
